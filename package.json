@@ -1,0 +1,22 @@
+{
+  "name": "lighthouse-playwright-framework",
+  "version": "1.0.0",
+  "description": "Lighthouse testing framework with Playwright and TypeScript",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "playwright test",
+    "audit": "ts-node src/cli/run-audit.ts",
+    "build": "tsc",
+    "lint": "eslint src/**/*.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0",
+    "lighthouse": "^11.0.0",
+    "playwright": "^1.40.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0"
+  },
+  "keywords": ["lighthouse", "playwright", "testing", "performance", "accessibility"]
+}
